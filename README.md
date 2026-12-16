@@ -29,3 +29,16 @@ npm run dev
 ```
 
 Abrir en el navegador: **http://localhost:5173/**
+
+---
+
+## Usuarios de la aplicación
+
+| Usuario | Contraseña | Rol |
+|---|---|---|
+| `admin` | `admin123` | Administrador |
+| `compras` | `compras123` | Compras |
+| `almacen` | `almacen123` | Almacén |
+| `ventas` | `ventas123` | Ventas |
+| `contador` | `contador123` | Contador |
+| `rrhh` | `rrhh123` | Recursos Humanos |
