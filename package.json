@@ -1,0 +1,19 @@
+{
+  "name": "erp-techsupply-solutions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ERP TechSupply Solutions - monorepo (backend + frontend)",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace=backend",
+    "build:backend": "npm run build --workspace=backend",
+    "typecheck:backend": "npm run typecheck --workspace=backend",
+    "start:backend": "npm run start --workspace=backend"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
